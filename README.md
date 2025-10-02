@@ -25,35 +25,25 @@ The dataset contains used car sales data with features including:
 - Transmission
 - Number of Owners
 - Selling Price (target variable)
+
 ## Usage
-
-Open the Jupyter Notebook Car_Price_Predictor.ipynb to explore, train, and evaluate models.
-
-Use the Python script car_price_predictor.py to make predictions on new data.
+1. Open the Jupyter Notebook `Car_Price_Predictor.ipynb` to explore, train, and evaluate models.
+2. Use the Python script `car_price_predictor.py` to make predictions on new data.
 
 ## Results
+- Ensemble models like Random Forest and XGBoost achieved the highest accuracy.
+- MAE, MSE, RMSE, and R² were used to compare performance.
 
-Ensemble models like Random Forest and XGBoost achieved the highest accuracy.
-
-MAE, MSE, RMSE, and R² were used to compare performance.
-
-Future Work
-
-Hyperparameter optimization using Grid Search or Bayesian Optimization
-
-Incorporating advanced regression models like LightGBM or CatBoost
-
-Building an interactive web-based prediction tool
-
-Using SHAP for feature importance visualization
+## Future Work
+- Hyperparameter optimization using Grid Search or Bayesian Optimization
+- Incorporating advanced regression models like LightGBM or CatBoost
+- Building an interactive web-based prediction tool
+- Using SHAP for feature importance visualization
 
 ## Technologies
+- Python
+- pandas, numpy, matplotlib, seaborn
+- scikit-learn
+- XGBoost
 
-Python
-
-pandas, numpy, matplotlib, seaborn
-
-scikit-learn
-
-XGBoost
 
