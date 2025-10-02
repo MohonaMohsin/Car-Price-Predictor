@@ -25,13 +25,13 @@ The dataset contains used car sales data with features including:
 - Transmission
 - Number of Owners
 - Selling Price (target variable)
-Usage
+## Usage
 
 Open the Jupyter Notebook Car_Price_Predictor.ipynb to explore, train, and evaluate models.
 
 Use the Python script car_price_predictor.py to make predictions on new data.
 
-Results
+## Results
 
 Ensemble models like Random Forest and XGBoost achieved the highest accuracy.
 
@@ -47,7 +47,7 @@ Building an interactive web-based prediction tool
 
 Using SHAP for feature importance visualization
 
-Technologies
+## Technologies
 
 Python
 
